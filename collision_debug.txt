@@ -1,0 +1,3 @@
+Frame, TrackID1, Class1, TrackID2, Class2, IoU
+272, 16, car, 20, motorcycle, 0.0051
+272, 13, car, 20, motorcycle, 0.1649
